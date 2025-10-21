@@ -1,0 +1,201 @@
+Experience,EducationLevel,CompanySize,Skills,Age,WorkHoursPerWeek,Salary
+6,Bachelor,Medium,Finance,26,31,61458.35
+19,Master,Small,Data Analysis,46,49,81391.23
+14,Master,Small,Software Development,23,57,69889.45
+10,Master,Medium,Finance,31,40,91028.26
+7,,Large,Machine Learning,51,33,108081.53
+6,PhD,Small,Software Development,26,44,76426.58
+18,Master,Small,Finance,54,35,95175.48
+10,PhD,Small,Finance,22,51,75319.1
+10,High School,Medium,Software Development,39,46,55120.55
+3,High School,Medium,Machine Learning,53,59,53610.22
+7,PhD,Large,Software Development,32,53,99176.54
+2,PhD,Large,Finance,42,35,78008.87
+1,Master,Large,Data Analysis,47,48,76741.55
+11,Bachelor,Medium,Data Analysis,46,59,66283.5
+5,PhD,Medium,Software Development,43,54,74613.49
+1,High School,Large,Finance,48,31,54471.84
+0,Master,Large,Data Analysis,34,44,69086.95
+11,PhD,Medium,Finance,54,40,91062.15
+11,High School,Large,Software Development,55,37,75566.33
+16,High School,Small,,56,55,66272.83
+9,Bachelor,Medium,Finance,22,48,69429.53
+15,Master,Large,Data Analysis,42,42,108390.0
+14,Master,Medium,Software Development,27,41,106512.89
+14,Bachelor,Small,Finance,49,34,76535.66
+18,Bachelor,Medium,Data Analysis,38,35,85123.73
+11,Master,Medium,Software Development,26,55,88210.97
+19,Master,Medium,Data Analysis,52,51,105294.8
+2,PhD,Medium,Data Analysis,26,33,70295.25
+4,PhD,Small,Machine Learning,59,48,75748.3
+18,Bachelor,Medium,Machine Learning,24,49,71376.92
+6,PhD,Medium,Software Development,44,30,82967.17
+8,High School,Large,,58,49,79647.82
+6,PhD,Medium,Software Development,58,46,80496.92
+17,PhD,Large,Machine Learning,31,41,145949.35
+3,High School,Small,Data Analysis,31,44,42841.98
+13,Bachelor,Small,Software Development,40,30,58552.27
+17,High School,Small,Software Development,38,55,78603.71
+8,PhD,Small,Data Analysis,42,43,73328.28
+1,Bachelor,Large,Software Development,35,35,77186.61
+19,PhD,Medium,,30,34,122501.57
+14,High School,Small,Machine Learning,22,59,67586.47
+6,High School,Medium,Software Development,34,40,63295.33
+11,PhD,Large,Finance,25,33,108838.08
+7,Master,Large,Data Analysis,22,42,97869.84
+14,Master,Large,Machine Learning,53,40,128057.17
+2,High School,Small,Machine Learning,55,32,43362.21
+13,High School,Medium,Finance,49,30,71039.97
+16,Master,Medium,Data Analysis,52,35,100749.96
+3,Master,Medium,Data Analysis,29,47,63124.44
+17,PhD,Large,Machine Learning,47,53,143651.14
+7,PhD,Small,Software Development,55,39,78720.81
+3,Master,,Machine Learning,24,34,85396.68
+1,PhD,Large,Data Analysis,33,52,83521.36
+5,PhD,Medium,Finance,22,39,77208.38
+9,Bachelor,Large,,26,41,97654.16
+3,,Medium,Data Analysis,51,31,66808.43
+17,High School,Small,Machine Learning,51,42,85318.4
+11,PhD,Medium,Software Development,38,37,90662.29
+1,PhD,Small,Machine Learning,44,31,70448.69
+9,Master,Medium,Machine Learning,36,49,90227.92
+3,High School,,Data Analysis,58,30,50396.13
+13,PhD,Large,Data Analysis,42,34,97965.46
+15,PhD,Small,Data Analysis,35,38,80789.21
+14,Bachelor,Small,Machine Learning,23,46,73878.07
+7,PhD,Small,Software Development,32,38,68751.34
+13,PhD,Medium,Finance,59,40,84565.22
+7,Bachelor,Medium,Finance,55,44,61857.92
+15,Master,Small,Data Analysis,59,53,82953.69
+12,PhD,Large,Data Analysis,55,35,113370.44
+17,Bachelor,Medium,Machine Learning,39,52,88179.15
+14,High School,Medium,Finance,51,32,62299.07
+12,Master,Medium,Data Analysis,36,59,73857.51
+8,,,Software Development,48,46,54719.49
+14,High School,Small,Software Development,55,34,71769.51
+12,Bachelor,Small,Data Analysis,59,59,62660.16
+0,PhD,Small,Data Analysis,54,57,58723.83
+6,Bachelor,Small,Finance,45,41,60937.47
+8,Bachelor,Large,Finance,36,47,85784.38
+0,Bachelor,Large,Machine Learning,51,43,70188.49
+11,Bachelor,Small,Finance,38,50,70553.63
+7,Master,Medium,,26,53,77442.23
+10,PhD,Small,Software Development,50,40,92470.21
+18,High School,Large,Data Analysis,25,38,90439.09
+16,High School,Large,Finance,31,31,94020.38
+7,PhD,Medium,Machine Learning,38,41,87249.39
+2,High School,Large,Software Development,31,32,49609.57
+2,PhD,Small,Software Development,38,32,56049.17
+0,High School,,Machine Learning,41,30,43602.5
+4,Bachelor,Small,Machine Learning,45,37,59067.23
+9,High School,Small,Software Development,26,51,50600.15
+6,PhD,Medium,Software Development,55,57,78966.1
+8,PhD,Small,Machine Learning,27,58,88272.22
+6,PhD,Large,Software Development,23,37,109302.68
+8,PhD,Small,Data Analysis,34,40,74458.01
+7,,Medium,Data Analysis,32,38,88219.17
+11,Master,Medium,Machine Learning,44,34,80114.55
+1,Master,Medium,Finance,37,43,66623.28
+0,High School,Small,Machine Learning,52,57,46987.03
+15,PhD,Medium,Machine Learning,32,59,104216.27
+4,High School,Medium,Finance,37,32,34304.41
+2,PhD,Small,Finance,29,50,68949.43
+11,PhD,Large,Finance,25,34,114284.6
+7,,Small,Data Analysis,25,34,55016.21
+2,Master,Medium,Software Development,46,48,70610.89
+0,Bachelor,Medium,Data Analysis,24,56,52220.87
+2,Master,Small,Software Development,53,43,49272.64
+4,Bachelor,Large,Data Analysis,24,55,66824.31
+14,Bachelor,Medium,Software Development,48,59,80938.96
+13,Bachelor,Medium,Data Analysis,50,33,76292.81
+2,Bachelor,Medium,Finance,53,54,56082.31
+0,Bachelor,Small,Machine Learning,40,42,36263.74
+4,High School,Medium,,42,39,50011.71
+13,Master,Large,Software Development,26,54,94793.08
+6,Bachelor,Medium,Finance,39,47,64993.29
+8,PhD,Medium,Data Analysis,49,37,80552.81
+14,Master,,Data Analysis,43,37,113410.99
+14,Master,Medium,Finance,42,36,87196.52
+9,Bachelor,Small,Data Analysis,27,37,54098.93
+12,High School,Small,Machine Learning,22,43,69182.21
+18,Bachelor,Small,Data Analysis,26,48,85465.28
+6,High School,Large,Machine Learning,33,58,64275.36
+16,PhD,Medium,Machine Learning,47,35,102111.27
+19,,Small,Finance,55,30,86052.65
+3,PhD,Large,Data Analysis,35,52,84516.44
+4,High School,Medium,Finance,47,44,50010.87
+6,High School,Large,Data Analysis,48,30,50999.51
+12,PhD,Small,Data Analysis,30,54,76290.46
+14,High School,Small,Software Development,47,46,55833.11
+10,PhD,Small,Data Analysis,43,30,78781.82
+3,Master,Large,Finance,51,44,81073.39
+12,PhD,Large,Machine Learning,38,52,120001.83
+6,Master,Small,Data Analysis,47,31,61393.36
+18,PhD,Large,Software Development,57,43,142066.65
+1,High School,Small,Finance,22,50,31085.61
+9,PhD,Small,Data Analysis,29,37,74130.24
+12,High School,Medium,,56,37,74453.29
+5,PhD,Large,Software Development,36,48,99914.03
+11,PhD,Small,,43,36,78636.13
+11,Bachelor,Small,Finance,35,48,66277.58
+19,High School,Large,Data Analysis,47,35,98556.09
+10,Bachelor,Medium,Machine Learning,49,35,84324.5
+6,,Medium,Software Development,44,32,50237.59
+0,Bachelor,Small,Data Analysis,35,36,46190.85
+0,Master,Large,Data Analysis,45,48,64342.07
+19,PhD,Medium,Machine Learning,23,37,107616.7
+12,High School,Large,Software Development,47,39,88667.08
+8,High School,Large,Software Development,35,49,71850.26
+2,PhD,Small,Data Analysis,28,44,63224.95
+6,,Medium,Data Analysis,24,44,54808.36
+5,High School,Small,Machine Learning,44,58,57860.41
+7,Bachelor,Medium,Machine Learning,39,30,71806.73
+8,,Medium,Software Development,59,49,46996.82
+4,Master,Medium,Finance,56,59,69189.23
+0,Master,Medium,Software Development,36,36,72269.21
+18,PhD,Medium,Data Analysis,46,56,98429.34
+9,High School,Large,Software Development,58,33,67287.76
+11,PhD,Small,Finance,49,58,83522.26
+14,Master,,Machine Learning,31,35,124386.54
+8,High School,,Finance,38,54,58580.46
+19,High School,Small,Finance,43,30,73560.85
+16,PhD,Medium,Finance,47,58,115075.37
+16,Master,Small,Machine Learning,46,34,98004.33
+19,High School,Large,Finance,38,56,107278.31
+11,PhD,Small,Finance,34,52,95044.29
+6,Master,Small,Finance,41,30,52443.85
+1,PhD,Small,Data Analysis,46,59,57269.62
+2,Bachelor,Small,,25,33,43958.66
+16,High School,,Machine Learning,31,51,80823.65
+4,Bachelor,Medium,Finance,24,31,60105.67
+16,Master,Small,,39,39,83603.64
+16,Bachelor,Small,Machine Learning,57,34,73625.82
+16,Bachelor,Large,Finance,43,56,98733.45
+1,Master,Small,Machine Learning,55,39,58820.32
+1,PhD,Large,Finance,29,30,82927.84
+4,Bachelor,Medium,Machine Learning,40,51,65627.34
+0,PhD,Small,Finance,58,35,60494.39
+0,Bachelor,Large,Finance,27,42,56616.36
+18,PhD,Large,Data Analysis,47,44,133307.57
+1,,,Data Analysis,55,33,58199.85
+11,Bachelor,Small,Finance,27,42,61523.38
+5,Master,Small,Finance,58,53,62253.84
+3,Bachelor,Large,Software Development,54,49,78270.84
+10,Master,Small,Machine Learning,43,53,75397.07
+16,Master,Large,Software Development,42,44,125263.47
+5,Bachelor,Small,Data Analysis,27,58,53415.28
+4,Bachelor,Large,Data Analysis,27,37,68257.29
+19,Bachelor,Small,Data Analysis,25,34,78590.13
+1,High School,Medium,Data Analysis,51,58,35437.27
+5,PhD,Small,Finance,32,44,67872.97
+10,High School,Small,Data Analysis,51,33,40977.35
+15,High School,Medium,Finance,52,41,68784.03
+15,Master,Small,Finance,45,42,79391.42
+0,Bachelor,,Data Analysis,30,31,45974.26
+8,PhD,Small,Data Analysis,24,56,73870.63
+5,Master,Large,Machine Learning,52,48,92923.89
+15,High School,Large,Software Development,58,48,103142.28
+2,Bachelor,Small,Data Analysis,57,33,41761.3
+19,Master,Small,Machine Learning,45,33,95381.46
+3,Bachelor,Small,Machine Learning,52,55,64469.94
+18,Master,Large,Software Development,27,40,114647.55
